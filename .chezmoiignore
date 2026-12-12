@@ -4,3 +4,6 @@ AGENTS.md
 
 # Passphrase-encrypted age identity
 key.txt.age
+
+# Keep Neovim plugin versions local
+.config/nvim/lazy-lock.json

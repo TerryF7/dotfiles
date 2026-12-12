@@ -5,5 +5,10 @@
 {{-   $local = fromToml .chezmoi.stdin -}}
 {{- end -}}
 {{- $shared := includeTemplate "codex-config.toml" . | fromToml -}}
+{{- $merged := mergeOverwrite (deepCopy $local) $shared -}}
+{{- if deepEqual $local $merged -}}
+  {{- .chezmoi.stdin -}}
+{{- else -}}
 #:schema https://developers.openai.com/codex/config-schema.json
-{{ mergeOverwrite (deepCopy $local) $shared | toToml }}
+{{ $merged | toToml }}
+{{- end -}}

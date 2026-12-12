@@ -6,9 +6,7 @@ Include ~/.orbstack/ssh/config
 # Allow other OpenSSH clients to skip the macOS Keychain option.
 IgnoreUnknown UseKeychain
 
-# config.d/ntu-tc2       ntu-tc2 address and login (managed by chezmoi)
-# config.d/ntu-tc2-vpn   ntu-tc2 proxy (managed by the Capstone VPN script)
-# config.d/nscc-aspire2a ntu-jump-host and nscc-aspire2a
+# Load managed hosts and machine-local settings.
 Include ~/.ssh/config.d/*
 
 # Keep defaults after host entries so host-specific settings take precedence.

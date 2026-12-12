@@ -1,10 +1,14 @@
+{{- $key := stat (joinPath .chezmoi.homeDir ".config/chezmoi/key.txt") -}}
+{{- if or (not $key) (eq $key.size 0) -}}
 #!/bin/sh
 set -eu
 key="$HOME/.config/chezmoi/key.txt"
-if [ ! -f "$key" ]; then
+if [ ! -s "$key" ]; then
+  umask 077
   printf '%s\n' "[age] Decrypting identity..."
   mkdir -p "$(dirname "$key")"
   "{{ .chezmoi.executable }}" age decrypt --passphrase --output "$key" "{{ .chezmoi.sourceDir }}/key.txt.age"
   chmod 600 "$key"
   printf '%s\n' "[age] Identity ready."
 fi
+{{ end -}}

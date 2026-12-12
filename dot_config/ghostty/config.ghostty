@@ -26,7 +26,6 @@ undo-timeout = 30s
 macos-option-as-alt = left
 copy-on-select = false
 selection-clear-on-copy = true
-clipboard-paste-protection = false
 
 # Shell integration
 shell-integration-features = ssh-env,ssh-terminfo,sudo

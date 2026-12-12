@@ -5,4 +5,14 @@
 {{-   $local = fromJson .chezmoi.stdin -}}
 {{- end -}}
 {{- $shared := includeTemplate "claude-settings.json" . | fromJson -}}
-{{ mergeOverwrite (deepCopy $local) $shared | toPrettyJson "  " }}
+{{- /* Older Claude Code versions use an object to disable attribution. */ -}}
+{{- $disabled := dict "commit" "" "pr" "" "sessionUrl" false -}}
+{{- if and (deepEqual (get $shared "attribution") false) (deepEqual (get $local "attribution") $disabled) -}}
+  {{- $_ := unset $shared "attribution" -}}
+{{- end -}}
+{{- $merged := mergeOverwrite (deepCopy $local) $shared -}}
+{{- if deepEqual $local $merged -}}
+  {{- .chezmoi.stdin -}}
+{{- else -}}
+{{ $merged | toPrettyJson "  " }}
+{{- end -}}

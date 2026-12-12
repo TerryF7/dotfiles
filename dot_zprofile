@@ -3,3 +3,8 @@ if [[ -n "$HOMEBREW_PREFIX" ]]; then
   path=("$HOMEBREW_PREFIX/bin" "$HOMEBREW_PREFIX/sbin" $path)
 fi
 path=("$HOME/.local/bin" $path)
+
+# OrbStack
+if [[ -r "$HOME/.orbstack/shell/init.zsh" ]]; then
+  source "$HOME/.orbstack/shell/init.zsh"
+fi

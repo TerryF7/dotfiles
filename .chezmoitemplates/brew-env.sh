@@ -1,12 +1,11 @@
 printf '%s\n' "[Environment] Loading Homebrew..."
-if command -v brew >/dev/null 2>&1; then
-  eval "$(brew shellenv)"
-elif [ -x /opt/homebrew/bin/brew ]; then
-  eval "$(/opt/homebrew/bin/brew shellenv)"
-elif [ -x /usr/local/bin/brew ]; then
-  eval "$(/usr/local/bin/brew shellenv)"
-else
-  echo "Homebrew is missing. Complete the Homebrew installation step first." >&2
+if ! brew_bin=$(PATH="${PATH:+$PATH:}/opt/homebrew/bin:/usr/local/bin" command -v brew); then
+  printf '%s\n' "Homebrew is missing. Complete the Homebrew installation step first." >&2
   exit 1
 fi
+
+# Let set -e catch shellenv failures before eval.
+brew_env=$("$brew_bin" shellenv sh)
+eval "$brew_env"
+unset brew_bin brew_env
 printf '%s\n' "[Environment] Homebrew ready."

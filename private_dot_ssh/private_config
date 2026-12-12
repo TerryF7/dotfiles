@@ -1,9 +1,17 @@
-# Allow non-Apple OpenSSH to skip the macOS Keychain option
+# Added by OrbStack: 'orb' SSH host for Linux machines
+# This only works if it's at the top of ssh_config (before any Host blocks).
+# This won't be added again if you remove it.
+Include ~/.orbstack/ssh/config
+
+# Allow other OpenSSH clients to skip the macOS Keychain option.
 IgnoreUnknown UseKeychain
 
-# Host entries kept in encrypted files
+# config.d/ntu-tc2       ntu-tc2 address and login (managed by chezmoi)
+# config.d/ntu-tc2-vpn   ntu-tc2 proxy (managed by the Capstone VPN script)
+# config.d/nscc-aspire2a ntu-jump-host and nscc-aspire2a
 Include ~/.ssh/config.d/*
 
+# Keep defaults after host entries so host-specific settings take precedence.
 Host *
   ServerAliveInterval 120
   UseKeychain yes

@@ -1,7 +1,5 @@
 # tmux Catppuccin theme
 [".config/tmux/plugins/catppuccin/tmux"]
-    type = "git-repo"
-    url = "https://github.com/catppuccin/tmux.git"
-    refreshPeriod = "168h"
-    clone.args = ["--depth", "1"]
-    pull.args = ["--ff-only"]
+    type = "archive"
+    url = "https://github.com/catppuccin/tmux/archive/refs/tags/v2.3.2.tar.gz"
+    stripComponents = 1

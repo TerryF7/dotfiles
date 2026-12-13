@@ -1,7 +1,8 @@
 #:schema https://developers.openai.com/codex/config-schema.json
 
+model_reasoning_effort = "high"
+
 [agents]
-max_concurrent_threads_per_session = 3
 default_subagent_reasoning_effort = "medium"
 
 # Terminal interface

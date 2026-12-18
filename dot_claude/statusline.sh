@@ -1,12 +1,19 @@
 #!/bin/bash
 # Claude Code statusline: model, dir, git branch, context and rate limits left
-input=$(cat)
-
-model=$(echo "$input" | jq -r '.model.display_name // empty')
-dir=$(echo "$input" | jq -r '.workspace.current_dir // .cwd // empty')
-ctx=$(echo "$input" | jq -r '.context_window.used_percentage // empty | 100 - .')
-five=$(echo "$input" | jq -r '.rate_limits.five_hour.used_percentage // empty | 100 - .')
-week=$(echo "$input" | jq -r '.rate_limits.seven_day.used_percentage // empty | 100 - .')
+# NUL delimiters preserve empty fields and whitespace in paths.
+{
+  for field in model dir ctx five week; do
+    IFS= read -r -d '' "$field" || exit 1
+  done
+} < <(jq -j '
+  def remaining: if type == "number" then 100 - . else "" end;
+  [ .model.display_name // "",
+    .workspace.current_dir // .cwd // "",
+    (.context_window.used_percentage | remaining),
+    (.rate_limits.five_hour.used_percentage | remaining),
+    (.rate_limits.seven_day.used_percentage | remaining)
+  ][] | ., "\u0000"
+')
 
 short="${dir/#$HOME/~}"
 

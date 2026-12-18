@@ -6,5 +6,8 @@
     "type": "command"
   },
   "theme": "auto",
-  "attribution": false
+  "attribution": {
+    "pr": "",
+    "sessionUrl": false
+  }
 }

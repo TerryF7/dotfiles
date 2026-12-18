@@ -4,13 +4,11 @@ export LANG="en_US.UTF-8"
 export EDITOR="nvim"
 export VISUAL="code --wait"
 export HOMEBREW_NO_ENV_HINTS=true
-export HOMEBREW_BUNDLE_NO_LOCK=true
 export HOMEBREW_BUNDLE_FILE="$HOME/.local/share/chezmoi/Brewfile"
 
 # Homebrew; child shells inherit it
 if [[ -z "$HOMEBREW_PREFIX" ]]; then
-  for brew in /opt/homebrew/bin/brew /usr/local/bin/brew \
-    /home/linuxbrew/.linuxbrew/bin/brew "$HOME/.linuxbrew/bin/brew"; do
+  for brew in /opt/homebrew/bin/brew /usr/local/bin/brew; do
     if [[ -x "$brew" ]]; then
       # Request the full environment even when Homebrew is first in PATH.
       eval "$(PATH="/usr/bin:$PATH" "$brew" shellenv zsh)"

@@ -1,9 +1,6 @@
 #!/bin/sh
 set -eu
-printf '%s\n' "[Homebrew] Preparing package installation..."
+# Brewfile hash: {{ include "Brewfile" | sha256sum }}
 {{ template "brew-env.sh" . }}
 
-printf '%s\n' "[Homebrew] Installing missing Brewfile packages..."
-brew bundle install --no-upgrade --file=- <<'BREWFILE'
-{{ include "Brewfile" }}BREWFILE
-printf '%s\n' "[Homebrew] Packages ready."
+brew bundle install --no-upgrade --file={{ joinPath .chezmoi.sourceDir "Brewfile" | quote }}

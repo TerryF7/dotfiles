@@ -1,0 +1,4 @@
+# Only commit encrypted files for the personal HPC skill.
+/dot_agents/skills/*ntu-hpc/**/*
+!/dot_agents/skills/*ntu-hpc/**/
+!/dot_agents/skills/*ntu-hpc/**/encrypted_*.age

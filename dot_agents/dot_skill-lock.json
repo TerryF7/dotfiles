@@ -1,0 +1,186 @@
+{
+  "version": 3,
+  "dismissed": {},
+  "skills": {
+    "playwright": {
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "installedAt": "2026-12-18T11:10:03.498Z",
+      "skillFolderHash": "74888f3c1d5581aea6415e78d5fbd760a8ab2a41",
+      "skillPath": "skills/.curated/playwright/SKILL.md",
+      "source": "openai/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/openai/skills.git",
+      "updatedAt": "2026-12-18T11:10:03.498Z"
+    },
+    "contributor": {
+      "commit": "0426768cd7a3bce1b6722470d2b45290c55094ca",
+      "installedAt": "2026-12-18T11:10:30.693Z",
+      "skillFolderHash": "d363af183ff449ad06bdb0fe847b51daced73069",
+      "skillPath": "skills/contributor/SKILL.md",
+      "source": "Hisn00w/ASu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Hisn00w/ASu-skills.git",
+      "updatedAt": "2026-12-18T11:10:30.693Z"
+    },
+    "evidence-recap": {
+      "commit": "0426768cd7a3bce1b6722470d2b45290c55094ca",
+      "installedAt": "2026-12-18T11:10:30.693Z",
+      "skillFolderHash": "2a5bcd7a5b3a018b6d24e84518979383bc163951",
+      "skillPath": "skills/evidence-recap/SKILL.md",
+      "source": "Hisn00w/ASu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Hisn00w/ASu-skills.git",
+      "updatedAt": "2026-12-18T11:10:30.693Z"
+    },
+    "great-resume": {
+      "commit": "0426768cd7a3bce1b6722470d2b45290c55094ca",
+      "installedAt": "2026-12-18T11:10:30.693Z",
+      "skillFolderHash": "d5c6f97aab611339c94eed0a2d1664fb8c9ba381",
+      "skillPath": "skills/great-resume/SKILL.md",
+      "source": "Hisn00w/ASu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Hisn00w/ASu-skills.git",
+      "updatedAt": "2026-12-18T11:10:30.693Z"
+    },
+    "interview": {
+      "commit": "0426768cd7a3bce1b6722470d2b45290c55094ca",
+      "installedAt": "2026-12-18T11:10:30.693Z",
+      "skillFolderHash": "76089806a705b0cfef079bc5b923c52f15674c9e",
+      "skillPath": "skills/interview/SKILL.md",
+      "source": "Hisn00w/ASu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Hisn00w/ASu-skills.git",
+      "updatedAt": "2026-12-18T11:10:30.693Z"
+    },
+    "job-apply": {
+      "commit": "0426768cd7a3bce1b6722470d2b45290c55094ca",
+      "installedAt": "2026-12-18T11:10:30.693Z",
+      "skillFolderHash": "71a2ca5f146bb0f5e3514aff92307d9a01d1acfe",
+      "skillPath": "skills/job-apply/SKILL.md",
+      "source": "Hisn00w/ASu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Hisn00w/ASu-skills.git",
+      "updatedAt": "2026-12-18T11:10:30.693Z"
+    },
+    "job-match": {
+      "commit": "0426768cd7a3bce1b6722470d2b45290c55094ca",
+      "installedAt": "2026-12-18T11:10:30.693Z",
+      "skillFolderHash": "ebc891342954ccf575b34209ad1b0d4a0cc15675",
+      "skillPath": "skills/job-match/SKILL.md",
+      "source": "Hisn00w/ASu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Hisn00w/ASu-skills.git",
+      "updatedAt": "2026-12-18T11:10:30.693Z"
+    },
+    "make-resume": {
+      "commit": "0426768cd7a3bce1b6722470d2b45290c55094ca",
+      "installedAt": "2026-12-18T11:10:30.693Z",
+      "skillFolderHash": "8c429e6fc87646981c7baf34aba28802e3772bdf",
+      "skillPath": "skills/make-resume/SKILL.md",
+      "source": "Hisn00w/ASu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Hisn00w/ASu-skills.git",
+      "updatedAt": "2026-12-18T11:10:30.693Z"
+    },
+    "offer": {
+      "commit": "0426768cd7a3bce1b6722470d2b45290c55094ca",
+      "installedAt": "2026-12-18T11:10:30.693Z",
+      "skillFolderHash": "8b486e19f52082bf61f724cb971264ee93a802ab",
+      "skillPath": "skills/offer/SKILL.md",
+      "source": "Hisn00w/ASu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Hisn00w/ASu-skills.git",
+      "updatedAt": "2026-12-18T11:10:30.693Z"
+    },
+    "project-guide": {
+      "commit": "0426768cd7a3bce1b6722470d2b45290c55094ca",
+      "installedAt": "2026-12-18T11:10:30.693Z",
+      "skillFolderHash": "03732289bb06fd7da99a841b925e9c3cfd8bd55f",
+      "skillPath": "skills/project-guide/SKILL.md",
+      "source": "Hisn00w/ASu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Hisn00w/ASu-skills.git",
+      "updatedAt": "2026-12-18T11:10:30.693Z"
+    },
+    "enhance-prompt": {
+      "commit": "10b1e077b1f59054af29a3bce87988741f4784e3",
+      "installedAt": "2026-12-18T11:10:29.142Z",
+      "skillFolderHash": "ee608061b9209907f5f296670483884c5eb20827",
+      "skillPath": "plugins/stitch-utilities/skills/enhance-prompt/SKILL.md",
+      "source": "google-labs-code/stitch-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/google-labs-code/stitch-skills.git",
+      "updatedAt": "2026-12-18T11:10:29.142Z"
+    },
+    "stitch::extract-design-md": {
+      "commit": "10b1e077b1f59054af29a3bce87988741f4784e3",
+      "installedAt": "2026-12-18T11:10:29.142Z",
+      "skillFolderHash": "cbd3c355d6f399ae4ab431611700ef5332d02611",
+      "skillPath": "plugins/stitch-design/skills/extract-design-md/SKILL.md",
+      "source": "google-labs-code/stitch-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/google-labs-code/stitch-skills.git",
+      "updatedAt": "2026-12-18T11:10:29.142Z"
+    },
+    "gemini-frontend-design": {
+      "commit": "482f4ef68d6faf4daca4443aca7a63d073f8f21d",
+      "installedAt": "2026-12-18T11:10:28.628Z",
+      "skillFolderHash": "f7bc01bee43b2fc33251eb2dbf72d513e58cec70",
+      "skillPath": "skills/gemini-frontend-design/SKILL.md",
+      "source": "google-gemini/demolab",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/google-gemini/demolab.git",
+      "updatedAt": "2026-12-18T11:10:28.628Z"
+    },
+    "a11y-debugging": {
+      "commit": "2446cc747d575c314884db321b30896c317fc326",
+      "installedAt": "2026-12-18T11:10:30.926Z",
+      "skillFolderHash": "6e7495ca418bc7465098f12a88a24051da3e956f",
+      "skillPath": "skills/a11y-debugging/SKILL.md",
+      "source": "ChromeDevTools/chrome-devtools-mcp",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp.git",
+      "updatedAt": "2026-12-18T11:10:30.926Z"
+    },
+    "apple-design": {
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "installedAt": "2026-12-18T11:10:34.420Z",
+      "skillFolderHash": "2c7cd38f7c24b7300cd4d724ae1179e92fab72bd",
+      "skillPath": "skills/apple-design/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "updatedAt": "2026-12-18T11:10:34.420Z"
+    },
+    "modern-web-guidance": {
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "installedAt": "2026-12-18T11:10:33.930Z",
+      "skillFolderHash": "2b24eced9111ad682a74731e01e22ea9f4d939d7",
+      "skillPath": "skills/modern-web-guidance/SKILL.md",
+      "source": "GoogleChrome/modern-web-guidance",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/GoogleChrome/modern-web-guidance.git",
+      "updatedAt": "2026-12-18T11:10:33.930Z"
+    },
+    "colab-operator": {
+      "commit": "8ba63ff1702dc15a7ac47bf68d187ca826f1d9b7",
+      "installedAt": "2026-12-18T11:10:34.232Z",
+      "skillFolderHash": "356addedfebc5f08fa5add4a2e2d77bc173718e7",
+      "skillPath": "skills/colab-operator/SKILL.md",
+      "source": "googlecolab/google-colab-cli",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/googlecolab/google-colab-cli.git",
+      "updatedAt": "2026-12-18T11:10:34.232Z"
+    },
+    "ppt-master": {
+      "commit": "de4d0172072fbdb9339eda463189f69ba76b94c1",
+      "installedAt": "2026-12-18T11:10:47.501Z",
+      "skillFolderHash": "2103f7e33af85c1ca201fab4f541720b8e28ee36",
+      "skillPath": "skills/ppt-master/SKILL.md",
+      "source": "hugohe3/ppt-master",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/hugohe3/ppt-master.git",
+      "updatedAt": "2026-12-18T11:10:47.501Z"
+    }
+  }
+}

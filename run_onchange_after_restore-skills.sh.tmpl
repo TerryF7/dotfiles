@@ -1,0 +1,36 @@
+#!/bin/sh
+set -eu
+# Skills lock: {{ include "dot_agents/dot_skill-lock.json" | sha256sum }}
+{{ template "brew-env.sh" . }}
+
+cd "$HOME"
+export DISABLE_TELEMETRY=1
+lock="$HOME/.agents/.skill-lock.json"
+skills() { npx -y skills@1.11.0 "$@"; }
+
+work=$(mktemp -d "$HOME/.agents/.restore.XXXXXXXX")
+trap 'rm -rf "$work"' EXIT
+skills list -g --json > "$work/list.json"
+cd "$work"
+# The CLI restores project locks. Only request absent, pinned global skills.
+jq -e --slurpfile list list.json '
+  if .version != 3 then error("Unsupported skills lock") else . end |
+  [$list[0][] | select(.status == "missing") | .name] as $missing |
+  {version: 2, skills: (.skills | with_entries(select(.key as $k | $missing | index($k))))}
+' "$lock" > missing.json
+jq -r '.skills | to_entries[] | select((.value.commit // "") | test("^[a-f0-9]{40}$") | not)
+  | "WARN: skipping unpinned skill " + .key' missing.json >&2
+jq '.skills |= with_entries(select((.value.commit // "") | test("^[a-f0-9]{40}$")))' missing.json > skills-lock.json
+if jq -e '.skills | length > 0' skills-lock.json >/dev/null; then
+  skills install -a codex --no-frozen-lockfile --no-telemetry
+  mkdir -p "$HOME/.agents/skills"
+  for dir in .agents/skills/*; do
+    test -f "$dir/SKILL.md"
+    dest="$HOME/$dir"
+    if [ -e "$dest" ] || [ -L "$dest" ]; then
+      echo "Refusing to overwrite $dest" >&2
+      exit 1
+    fi
+    mv "$dir" "$dest"
+  done
+fi

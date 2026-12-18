@@ -2,9 +2,6 @@
 
 model_reasoning_effort = "high"
 
-[agents]
-default_subagent_reasoning_effort = "medium"
-
 # Terminal interface
 [tui]
 notification_condition = "unfocused"

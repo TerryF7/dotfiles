@@ -2,4 +2,5 @@
 [".config/tmux/plugins/catppuccin/tmux"]
     type = "archive"
     url = "https://github.com/catppuccin/tmux/archive/refs/tags/v2.3.2.tar.gz"
+    checksum.sha256 = "c6ec7f1d265e1bc439675784fc5a9a41bce347d89543564a1cb6df884997ffae"
     stripComponents = 1

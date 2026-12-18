@@ -1,0 +1,25 @@
+name: Validate dotfiles
+
+on: [push, pull_request, workflow_dispatch]
+
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: macos-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Install validation tools
+        run: brew install chezmoi luajit gitleaks python@3.12
+      - name: Check for exposed secrets
+        run: gitleaks dir --redact --no-banner .
+      - name: Validate files and render templates
+        run: bash .github/validate.sh
